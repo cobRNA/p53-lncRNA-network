@@ -2,9 +2,16 @@
 
 Data accompanying the review by Liu, Sukhenko, Yaghmouri, Mehdi, Swiatkowska, Dutkiewicz, Koralewska and Uszczyńska-Ratajczak.
 
+<p align="center">
+  <img src="github_1.png" width="600" alt="The canonical p53 network">
+</p>
+
+<p align="center">
+  <em>Figure 1. The canonical p53 network.</em>
+</p>
 ## Contents
 
-`p53_lncRNA_35.tsv` lists the 35 long noncoding RNAs discussed in the review. They were selected from 89 lncRNAs with a direct experimental link to p53, identified in a screen of 384 publications.
+[`p53_lncRNA_35.tsv`](p53_lncRNA_35.tsv) lists the 35 long noncoding RNAs discussed in the review. They were selected from 89 lncRNAs with a direct experimental link to p53, identified in a screen of 384 publications.
 
 | Column | Meaning |
 |---|---|
