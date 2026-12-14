@@ -18,7 +18,7 @@ Data accompanying the review by Liu, Sukhenko, Yaghmouri, Mehdi, Swiatkowska, Du
 | `lncRNA` | name of the transcript, with a common alias where one exists |
 | `link_to_p53` | direction of the regulation (acts on p53, induced or repressed by p53, feedback) |
 | `reported_mechanism` | mechanism as reported in the cited study |
-| `step_of_p53_life_cycle` | step on which the transcript acts, as placed in Figure 4 of the review |
+| `step_of_p53_life_cycle` | step on which the transcript acts, as placed in Figure 3 of the review |
 | `references` | supporting publications, separated by ` \| ` |
 
 Rows are grouped by the direction of the regulation and ordered within each group along the life cycle of p53.
