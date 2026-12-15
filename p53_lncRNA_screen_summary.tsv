@@ -1,0 +1,90 @@
+lncRNA	name_in_review	records	evidence_class	p53_form_reported	copy_number_reported	compartment_reported	lncRNA_perturbed	p53_control_used	read_in_full	selected_for_review	selection_step	selection_note
+7SL	7SL	1	binds TP53 mRNA	no	no	no	yes	yes	yes	yes	added from the screen	represses translation of TP53 mRNA by competing with HuR at the 3′ untranslated region
+A2M-AS1		1	direct target of p53	no	no	no	yes	yes	yes	no		
+AGPG	AGPG	1	direct target of p53	no	yes	yes	yes	yes	yes	yes	added from the screen	repressed by p53; copy number and compartment reported
+CAIF		1	binds p53 protein	no	no	no	yes	yes	yes	no		
+DANCR		1	binds p53 protein	no	no	no	yes	no	yes	no		
+DINO	DINO	1	direct target with feedback	yes	yes	no	yes	yes	yes	yes	initial set	
+EMS	EMS	1	direct target with feedback	no	no	no	yes	yes	yes	yes	added from the screen	double-negative loop: repressed by p53 and represses p53 translation through CPEB2
+EPB41L4A-AS1		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+FENDRR		2	binds p53 protein	no	no	yes	yes	yes	yes	no		
+FIT		1	binds p53 protein	not assessable	not assessable	not assessable	not assessable	not assessable	no	no		
+GAS5		2	binds p53 protein	no	no	no	yes	no	yes	no		
+GClnc1		2	binds p53 protein	not assessable	not assessable	yes	yes	yes	no	no		
+H19		4	binds p53 protein | direct target of p53	no	no	no	yes	yes	yes	no		
+HOTAIR	HOTAIR	1	direct target with feedback	no	no	no	yes	yes	yes	yes	added from the screen	discussed for the complex of PURB and HOTAIR (Xia 2025), an indirect link recorded in the excluded table; the included record (Zhai 2016) is not used in the review
+HOXB-AS1		1	binds p53 protein	no	no	no	yes	no	yes	no		
+IGFBP7-AS1		1	direct target of p53	no	not assessable	not assessable	yes	not assessable	no	no		
+LED		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+LFPM	LFPM	1	direct target with feedback	yes	not assessable	not assessable	not assessable	not assessable	no	yes	added from the screen	binds the L2 loop of the mutant p53 R175H selectively
+linc-475		1	direct target with feedback	no	not assessable	not assessable	yes	not assessable	no	no		
+linc-ROR	linc-ROR	1	direct target with feedback	no	no	yes	yes	yes	yes	yes	initial set	
+LINC00176	LINC00176	1	direct target of p53	yes	yes	no	yes	yes	yes	yes	initial set	
+LINC00324	LINC00324	1	direct target with feedback	yes	yes	yes	yes	yes	yes	yes	initial set	
+LINC01125		1	direct target with feedback	no	no	yes	yes	yes	yes	no		
+LINC01140		1	direct target of p53	no	not assessable	not assessable	yes	yes	no	no		
+LINC01480		1	direct target of p53	no	no	yes	no	yes	yes	no		
+LINC01594	LINC01594	1	binds p53 protein	no	no	yes	yes	yes	yes	yes	initial set	
+LINC01605		1	direct target of p53	no	no	no	yes	yes	yes	no		
+LINC02593	LINC02593	1	binds p53 protein	yes	no	yes	yes	no	yes	yes	initial set	
+lincRNA-Gadd45g		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+lincRNA-Mkln1		1	direct target of p53	no	no	no	no	yes	yes	no		
+lincRNA-p21	lincRNA-p21	7	direct target of p53	no	no	yes	yes	yes	yes	yes	initial set	
+lnc-HUR1		1	binds p53 protein	not assessable	not assessable	not assessable	yes	not assessable	no	no		
+lnc-HZ01		1	direct target with feedback	not assessable	not assessable	not assessable	not assessable	not assessable	no	no		
+lnc-Ip53	lnc-Ip53	1	direct target with feedback	no	no	no	yes	yes	yes	yes	initial set	
+lnc1267		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+lnc273-31		1	direct target of p53	no	no	yes	yes	no	yes	no		
+lnc273-34		1	direct target of p53	no	no	yes	yes	no	yes	no		
+lncCIRPIL	lncCIRPIL	1	binds p53 protein	yes	no	yes	yes	yes	yes	yes	initial set	
+lncPRESS1		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+lncRNA-6395		1	binds p53 protein	not assessable	not assessable	not assessable	yes	yes	no	no		
+lncRNA-CF129		1	binds p53 protein	no	no	yes	yes	yes	yes	no		
+lncRNA-HMG	lncRNA-HMG	1	binds p53 protein	no	no	yes	yes	yes	yes	yes	initial set	
+LNPPS	LNPPS	1	binds p53 protein	no	no	yes	yes	no	yes	yes	added from the screen	location determined, tested with wild-type and mutant p53, binding region of the RNA mapped
+LOC285194		2	binds p53 protein | direct target of p53	no	no	yes	yes	yes	yes	no		
+LOC401317		1	direct target of p53	no	no	no	yes	no	yes	no		
+loc643401		1	direct target of p53	no	no	no	yes	yes	yes	no		
+LOC644656	LOC644656	1	direct target with feedback	no	no	yes	yes	yes	yes	yes	added from the screen	places the feedback upstream of p53, at the kinase DNA-PKcs
+Ltc4s-as		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+LUCAT1		1	binds p53 protein	no	no	yes	yes	yes	yes	no		
+MAGEA4-AS1		1	binds p53 protein	no	no	yes	yes	no	yes	no		
+MALAT1	MALAT1	3	binds p53 protein | direct target of p53	no	no	yes	yes	yes	yes	yes	initial set	
+MANCR		1	binds p53 protein	no	no	no	yes	yes	yes	no		
+MCM3AP-AS1 (MCAS1)		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+MEG3	MEG3	8	binds p53 protein	yes	no	yes	yes	yes	yes	yes	initial set	
+NEAT1	NEAT1	5	direct target of p53 | direct target with feedback	no	no	yes	yes	yes	yes	yes	initial set	
+OIP5-AS1	OIP5-AS1	1	binds p53 protein	no	no	no	yes	yes	yes	yes	added from the screen	increases p53 occupancy at a single promoter (POX); compared with LINC01594
+PANDA (PANDAR)	PANDA (PANDAR)	4	binds p53 protein | direct target of p53	yes	no	yes	yes	yes	yes	yes	initial set	
+PGM5-AS1		1	direct target of p53	no	not assessable	not assessable	yes	not assessable	no	no		
+PICART1		1	direct target of p53	no	not assessable	not assessable	yes	not assessable	no	no		
+PiHL	PiHL	1	direct target with feedback	no	yes	yes	yes	yes	yes	yes	added from the screen	acts from the nucleolus through RPL11 and MDM2; copy number reported
+PINCR	PINCR	1	direct target of p53	no	yes	yes	yes	yes	yes	yes	added from the screen	absolute copy number reported before and after DNA damage; acts with Matrin 3
+PINT	PINT	1	direct target of p53	no	no	yes	yes	yes	yes	yes	initial set	
+PR-lncRNA-1		1	direct target with feedback	no	no	yes	yes	yes	yes	no		
+PR-lncRNA-10		1	direct target with feedback	no	no	yes	yes	yes	yes	no		
+PSLR-1		1	direct target of p53	no	no	no	yes	no	yes	no		
+PSLR-2		1	direct target of p53	no	no	no	yes	no	yes	no		
+PTSL	PTSL	1	direct target of p53	no	no	no	yes	yes	yes	yes	initial set	
+PURPL	PURPL	4	direct target of p53 | direct target with feedback	no	yes	yes	yes	yes	yes	yes	added from the screen	feedback through protein partners (HuR, MYBBP1A) that later studies did not reproduce; copy number reported
+PVT1	Pvt1b	5	direct target of p53	no	yes	yes	yes	yes	yes	yes	added from the screen	p53 induces one isoform, Pvt1b, which acts in cis at Myc; copy number reported
+RP11-431M3.1		1	direct target of p53	no	not assessable	not assessable	yes	not assessable	no	no		
+RP3-510D11.2		1	direct target of p53	no	no	no	yes	yes	yes	no		
+SCARNA10		1	binds p53 protein	not assessable	not assessable	not assessable	yes	not assessable	no	no		
+SNHG1		1	direct target of p53	no	no	no	no	yes	yes	no		
+SNHG15		1	direct target of p53	not assessable	not assessable	not assessable	not assessable	not assessable	no	no		
+SOCS2-AS1		1	binds p53 protein	not assessable	not assessable	not assessable	yes	not assessable	no	no		
+SPARCLE	SPARCLE	1	direct target of p53	no	yes	yes	yes	yes	yes	yes	added from the screen	copy number measured; required for apoptosis at 8 to 16 copies per cell
+TCERG1L-AS1	TCERG1L-AS1	1	direct target of p53	no	no	no	yes	yes	yes	yes	initial set	
+TILR	TILR	1	binds TP53 mRNA	no	not assessable	not assessable	yes	not assessable	no	yes	added from the screen	binds TP53 mRNA together with PCBP2 and represses its translation; not induced by p53
+TP53TG1	TP53TG1	1	direct target of p53	no	no	yes	yes	yes	yes	yes	initial set	
+TRINGS		1	direct target of p53	no	not assessable	not assessable	not assessable	not assessable	no	no		
+TRMP		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+TUG1		1	direct target of p53	no	no	yes	yes	yes	yes	no		
+TUSC7		1	direct target of p53	no	not assessable	not assessable	yes	not assessable	no	no		
+TYKRIL	TYKRIL	1	binds p53 protein	yes	no	yes	yes	yes	yes	yes	added from the screen	binds the N-terminal region of human but not of mouse p53; example of a difference between species
+uc061hsf.1		1	direct target of p53	no	not assessable	not assessable	yes	not assessable	no	no		
+WRAP53α	WRAP53α	1	binds TP53 mRNA	no	no	yes	yes	yes	yes	yes	initial set	
+ZEB1-AS1		2	direct target of p53	no	no	yes	yes	no	yes	no		
+ZFAS1		1	direct target of p53	no	not assessable	not assessable	not assessable	not assessable	no	no		
+Zmat3-as		1	direct target of p53	no	no	yes	yes	yes	yes	no		
