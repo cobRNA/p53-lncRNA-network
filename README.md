@@ -3,7 +3,7 @@
 Data accompanying the review by Liu, Sukhenko, Yaghmouri, Mehdi, Swiatkowska, Dutkiewicz, Koralewska and Uszczyńska-Ratajczak.
 
 <p align="center">
-  <img src="graphical_abstract.png" width="750"
+  <img src="graphical_abstract.png" width="900"
        alt="Graphical abstract">
 </p>
 
