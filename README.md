@@ -3,11 +3,12 @@
 Data accompanying the review by Liu, Sukhenko, Yaghmouri, Mehdi, Swiatkowska, Dutkiewicz, Koralewska and Uszczyńska-Ratajczak.
 
 <p align="center">
-  <img src="Figure_1.png" width="600" alt="The canonical p53 network">
+  <img src="graphical_abstract.png" width="750"
+       alt="Graphical abstract">
 </p>
 
 <p align="center">
-  <em>Figure 1. The canonical p53 network.</em>
+  <em>Graphical abstract</em>
 </p>
 
 ## Files
