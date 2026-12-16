@@ -60,7 +60,7 @@ A paper that studies several lncRNAs gives one record per lncRNA.
 | not primary research | 23 |
 | no named lncRNA | 15 |
 
-**Scoring.** Each included paper was scored against a written rubric, from the full text in PubMed Central where one could be retrieved (95 records) and from the abstract otherwise (32 records, column `read_from`). Eight papers discussed in the review were scored from PDFs supplied by the authors. Supplementary files were not read. A score of `yes` means that the text shows it. `not assessable` means that the text read is silent, which is the usual value for a record scored from an abstract. Screening and scoring were done by Claude (Anthropic), one reading per paper, and have not yet been checked by a second reader. The column `scoring_confidence` marks the records that most need checking.
+**Scoring.** Each included paper was scored against a written rubric, from the full text in PubMed Central where one could be retrieved, or from a PDF supplied by the authors (96 records in all), and from the abstract otherwise (31 records, column `read_from`). Nine papers discussed in the review were scored from PDFs supplied by the authors. Supplementary files were not read. A score of `yes` means that the text shows it. `not assessable` means that the text read is silent, which is the usual value for a record scored from an abstract. Screening and scoring were done by Claude (Anthropic), one reading per paper, and have not yet been checked by a second reader. The column `scoring_confidence` marks the records that most need checking.
 
 ## Columns of `p53_lncRNA_35.tsv`
 
@@ -154,13 +154,13 @@ The screen found 89 named lncRNAs with a direct link to p53. The review discusse
 
 **Added from the screen, 15 lncRNAs.** After scoring, lncRNAs were added when they contributed something that the initial set lacked. This was either a measurement of one of the properties that the review examines (a region or form of p53, an absolute copy number, a compartment) or a mechanism that was not yet represented, such as a further step of the life cycle, another type of feedback loop or a new partner. The reason for each lncRNA is given in `selection_note`. One of them, HOTAIR, is discussed for its complex with PURB (Xia 2025), which the screen classed as indirect and which is in the excluded table.
 
-**What the selection covers.** The 34 selected lncRNAs of the summary table include every lncRNA of the screen for which a region of p53 was mapped or isoforms were compared (9) and every lncRNA with an absolute copy number (9), 15 lncRNAs in all. None of the 55 lncRNAs that were left out has either. The compartment did not guide the selection: it was determined for 23 of the selected and 23 of the other lncRNAs. A loss-of-function or gain-of-function experiment is recorded for 33 of the 34 selected lncRNAs and for 47 of the 55 others.
+**What the selection covers.** The 34 selected lncRNAs of the summary table include every lncRNA of the screen for which a region of p53 was mapped or isoforms were compared (9) and every lncRNA with an absolute copy number (10), 15 lncRNAs in all. None of the 55 lncRNAs that were left out has either. The compartment did not guide the selection: it was determined for 24 of the selected and 23 of the other lncRNAs. A loss-of-function or gain-of-function experiment is recorded for all 34 selected lncRNAs and for 47 of the 55 others.
 
 ## Notes and limits
 
 - The search finds papers whose title or abstract uses the listed phrases, so it is not exhaustive. Exclusions decided from the abstract alone could change on a full-text reading.
-- LFPM and TILR were scored from the abstract only, because no full text was available in PubMed Central. The review discusses both from the full papers, so it reports more for them than these tables do.
-- Figure 5 of the review uses these tables together with the full texts of the papers that the review cites. For LFPM, TILR, RMRP and the complex of PURB and HOTAIR it therefore shows properties that are not scored here.
+- TILR was scored from the abstract only, because no full text was available. The review may therefore report more for it than these tables do. LFPM was first scored from the abstract and was rescored on 16 December 2026 from the publisher's PDF. Its supplementary figures were not read, so its copy number is recorded as stated in the text of the paper.
+- Figure 5 of the review uses these tables together with the full texts of the papers that the review cites. For TILR, RMRP and the complex of PURB and HOTAIR it therefore shows properties that are not scored here.
 - Pvt1b is recorded under PVT1, with the name used in each paper in `name_in_paper`. PURPL is also known as LINC01021 and PANDA as PANDAR.
 - Mechanisms in `p53_lncRNA_35.tsv` are those reported by the cited authors and are not an independent assessment. Two entries are indirect (RMRP, HOTAIR), one concerns a mutant form of p53 only (LFPM), and one is disputed in the literature (PURPL).
 - Four excluded papers are marked as retracted in PubMed. For the included papers the screen recorded 3 errata and no retraction.

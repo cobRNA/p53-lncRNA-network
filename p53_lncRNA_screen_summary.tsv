@@ -16,7 +16,7 @@ HOTAIR	HOTAIR	1	direct target with feedback	no	no	no	yes	yes	yes	yes	added from 
 HOXB-AS1		1	binds p53 protein	no	no	no	yes	no	yes	no		
 IGFBP7-AS1		1	direct target of p53	no	not assessable	not assessable	yes	not assessable	no	no		
 LED		1	direct target of p53	no	no	yes	yes	yes	yes	no		
-LFPM	LFPM	1	direct target with feedback	yes	not assessable	not assessable	not assessable	not assessable	no	yes	added from the screen	binds the L2 loop of the mutant p53 R175H selectively
+LFPM	LFPM	1	direct target with feedback	yes	yes	yes	yes	yes	yes	yes	added from the screen	binds the L2 loop of the mutant p53 R175H selectively
 linc-475		1	direct target with feedback	no	not assessable	not assessable	yes	not assessable	no	no		
 linc-ROR	linc-ROR	1	direct target with feedback	no	no	yes	yes	yes	yes	yes	initial set	
 LINC00176	LINC00176	1	direct target of p53	yes	yes	no	yes	yes	yes	yes	initial set	
